@@ -1,2 +1,1 @@
-Hello, Hexlet!
-Second line
+Hello, Hexlet! How are you?
